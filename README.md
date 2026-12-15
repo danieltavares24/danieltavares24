@@ -1,43 +1,25 @@
 # Daniel Tavares
-
-Cientista de Dados.
-
----
+**Cientista de Dados | Agentes de IA e IA Generativa**
 
 ## Sobre
+Construo aplicações de IA Generativa: sistemas com LLMs, arquiteturas RAG e agentes que usam ferramentas (tool use), integrados a APIs e bancos de dados. Meus projetos cobrem o caminho completo: preparação dos dados, recuperação de informação, orquestração do agente e resposta ao usuário.
 
-Desenvolvo soluções de Visão Computacional e Machine Learning aplicadas 
-a problemas reais — detecção de objetos, identificação de anomalias visuais 
-e automação de processos baseados em imagem.
-
-Minha abordagem é prática: projetos completos, do treinamento do modelo 
-ao deploy, com código público e resultados mensuráveis.
-
----
+Minha abordagem é prática: projetos completos, com código público, README claro e exemplos de uso.
 
 ## Stack Tecnológica
-
-- **Visão Computacional:** YOLOv8, OpenCV
-- **Machine Learning:** Scikit-Learn, LightGBM, TensorFlow
+- **IA Generativa:** LLMs via API, RAG, agentes e tool use
+- **Recuperação de informação:** embeddings, banco vetorial
 - **Linguagem:** Python
-- **Dados:** Pandas, NumPy, SQL
-- **Deploy:** Streamlit, Gradio, Hugging Face Spaces
-
----
+- **Dados e integração:** SQL, APIs, Pandas
+- **Interface e deploy:** Streamlit, Gradio
 
 ## Projetos em Destaque
-
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Detecção de Trincas em Paredes](https://github.com/danieltavares24/deteccao-trincas-paredes-yolov8) | Segmentação de instância com YOLOv8 — mAP@50: 62.3% | YOLOv8, Python |
-| [Detecção de EPIs](https://github.com/danieltavares24/deteccao-epis-yolov8) | Monitoramento de EPIs em tempo real — mAP@50: 96.8% | YOLOv8, Python |
-| [Contador de Parafusos](https://github.com/danieltavares24/contador-parafusos-visao-computacional) | Contagem automatizada para picking industrial | OpenCV, Streamlit |
-| [Detecção de Fraudes](https://github.com/danieltavares24/deteccao-fraudes-cartao-credito) | Classificação com dados desbalanceados | Scikit-Learn, Streamlit |
-| [Hackathon Forecast 2025](https://github.com/danieltavares24/hackathon-forecast-vendas-2025) | 17º lugar — previsão de vendas no varejo | LightGBM, Python |
+| Assistente RAG para editais de concurso | Responde dúvidas sobre editais citando o trecho de origem (em desenvolvimento) | Python, LLM, embeddings, banco vetorial |
 
----
+## Em andamento
+- Curso Agentes de IA (DIO), conclusão prevista em fevereiro de 2027
 
 ## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Tavares-blue)](https://linkedin.com/in/daniel-tavares-3840a0226)
-[![GitHub](https://img.shields.io/badge/GitHub-danieltavares24-black)](https://github.com/danieltavares24)
+[LinkedIn](https://www.linkedin.com/in/daniel-tavares-311bb6445/) • [GitHub](https://github.com/danieltavares24)
